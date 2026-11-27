@@ -19,8 +19,8 @@ esphome:
       - m5stack/M5Dial@1.0.3
       - m5stack/M5GFX@0.2.28
     build_flags:
-      - -I$PROJECT_PACKAGES_DIR/framework-espidf/components/esp_lcd/include
-      - -I$PROJECT_PACKAGES_DIR/framework-arduinoespressif32/tools/sdk/esp32s3/include/esp_lcd
+      - !literal "-I$PROJECT_PACKAGES_DIR/framework-espidf/components/esp_lcd/include"
+      - !literal "-I$PROJECT_PACKAGES_DIR/framework-arduinoespressif32/tools/sdk/esp32s3/include/esp_lcd"
 
 
 external_components:
