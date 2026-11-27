@@ -1,6 +1,12 @@
 #pragma once
 #include "esphome.h"
 #include "esphome/components/api/api_pb2.h"
+#include "esphome/core/version.h"
+#if ESPHOME_VERSION_CODE >= VERSION_CODE(2026, 11, 0)
+#define HA_STR(x) ProgmemStringRef(StringRef(x))
+#else
+#define HA_STR(x) StringRef(x)
+#endif
 
 namespace esphome
 {
